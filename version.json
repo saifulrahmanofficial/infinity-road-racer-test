@@ -1,0 +1,23 @@
+{
+ "version": 37,
+ "size": 73741859,
+ "pck_size": 128351920,
+ "sha256": "efc99ea87dc7fda82d1c36ecdc9769ca3fd67019aa5a41ae64974de26002824d",
+ "parts": [
+  "game_v37.part000",
+  "game_v37.part001",
+  "game_v37.part002",
+  "game_v37.part003",
+  "game_v37.part004",
+  "game_v37.part005",
+  "game_v37.part006",
+  "game_v37.part007",
+  "game_v37.part008",
+  "game_v37.part009",
+  "game_v37.part010",
+  "game_v37.part011",
+  "game_v37.part012",
+  "game_v37.part013",
+  "game_v37.part014"
+ ]
+}
